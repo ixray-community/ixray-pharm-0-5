@@ -1,0 +1,97 @@
+[_effect]
+action_count = 5
+flags = 16385
+max_particles = 1
+version = 1
+
+[action_0000]
+action_name = killold
+action_type = 10
+bool_kill_less_than = off
+flags = 1
+flt_age_limit = 0.36
+version = 3
+
+[action_0001]
+action_name = source
+action_type = 21
+bool_align_rotation_velocity_to_rotation = off
+bool_allow_rotate = off
+bool_color_random_alpha = off
+bool_single_size = on
+flags = 1
+flt_age_sigma = 0
+flt_color_alpha = 0.36
+flt_color_alpha_2 = 0
+flt_parent_motion = 0
+flt_rate = 60
+flt_starting_age = 0
+version = 3
+
+[action_0002]
+action_name = targetsize
+action_type = 24
+flags = 1
+vec_scale = 5, 5, 5
+vec_size = 0.42, 0.42, 0.42
+version = 3
+
+[action_0003]
+action_name = targetcolor
+action_type = 23
+flags = 1
+flt_alpha = 0
+flt_scale = 9
+flt_timefrom = 0
+flt_timeto = 1
+vec_color = 0.45, 0.62, 0.68
+version = 3
+
+[action_0004]
+action_name = move
+action_type = 12
+flags = 1
+version = 3
+
+[domain_action_0001_color]
+type = 0
+v0 = 0.81, 0.93, 1
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[domain_action_0001_domain]
+type = 0
+v0 = 0, 0, 0
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[domain_action_0001_rotation]
+type = 0
+v0 = 0, 0, 0
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[domain_action_0001_rotation_velocity]
+type = 0
+v0 = 0, 0, 0
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[domain_action_0001_size]
+type = 0
+v0 = 0.18, 0.18, 0.18
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[domain_action_0001_velocity]
+type = 0
+v0 = 0, 0, 0
+v1 = 0, 0, 0
+v2 = 0, 0, 0
+
+[sprite]
+shader = particles\alpha_add
+texture = pharm\glow2
+
+[timelimit]
+value = 0.09
